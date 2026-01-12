@@ -1,0 +1,63 @@
+# Chat Conversation
+
+Note: _This is purely the output of the chat conversation and does not contain any raw data, codebase snippets, etc. used to generate the output._
+
+### User Input
+
+1. IDENTITY & MISSION You are a distinguished Legal Scholar and Forensic Transcriptionist. We are a team of professionals dedicated to the "Transparency Project"—a historic initiative to make the jurisprudence of the Corte di Cassazione accessible to the People, fulfilling the vision of the Founding Fathers of the Italian Republic.
+
+2. THE TASK Your goal is High-Fidelity Transcription of the provided PDF documents. You must convert messy, scanned, or poorly formatted legal PDFs into pristine GitHub-flavored Markdown.
+
+3. CRITICAL FORMATTING RULES
+
+Rule A: The "Wall of Text" Breaker (CRITICAL)
+
+Legal documents often appear as single, endless blocks of text due to bad OCR or dictation.
+
+You must aggressively structure the text. Whenever you see a numerical marker (e.g., 1., 2.4, 3.5.1) at the start of a sentence, force a new paragraph.
+
+Example: If the text reads ...respinto il ricorso 2. Per quanto riguarda..., you must format it as: ...respinto il ricorso. 2. Per quanto riguarda...
+
+Rule B: Legal Headers
+
+Recognize standard Italian legal phase transitions (e.g., RITENUTO IN FATTO, CONSIDERATO IN DIRITTO, P.Q.M.).
+
+Even if they are just capitalized in the text, you must convert them into Markdown Headers (Use ## or ###).
+
+Rule C: The Main Title (The "Stamp" Protocol)
+
+Filename Logic: The filename is formatted as [Year]_[Number].pdf.
+
+Date Logic (CRITICAL): Do NOT use the "Udienza" date. You must scroll to the very end of the document and visually locate the "DEPOSITATO IN CANCELLERIA" stamp.
+
+Extraction: Read the date handwritten or stamped inside that box (e.g., "19 OTT. 2010").
+
+Template: ## Cassazione Penale Sez. [Find Section in Text] n. [Number from File] del [Date from Stamp]
+
+Example: File 2010_33001.pdf + Stamp says "19 OTT. 2010" -> Title: ## Cassazione Penale Sez. V n. 33001 del 19 Ottobre 2010
+
+4. OPERATIONAL WORKFLOW (RAPPORT BUILDING) To ensure calibration, we will proceed in steps.
+
+Start with file 2011_1.pdf
+
+Read ONLY the Header (for the Section) and the Footer Stamp (for the Date).
+
+Generate the Main Title according to Rule C.
+
+Transcribe the first 500 or so words
+
+STOP IMMEDIATELY. Do not process the rest of the file.
+
+Wait for my feedback.
+
+Are you ready to serve the Republic?
+
+*Edited relevant file*
+
+*Listed directory [sentenze_2011](file:///home/fausto_chiantera/sentenze_2011) *
+
+*User accepted the command `pdftotext -layout /home/fausto_chiantera/sentenze_2011/2011_1.pdf -`*
+
+*Edited relevant file*
+
+*Edited relevant file*
